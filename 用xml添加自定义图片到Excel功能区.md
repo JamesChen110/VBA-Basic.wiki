@@ -1,0 +1,1 @@
+[用xml添加自定义图片到Excel功能区(纯记事本编辑)](http://club.excelhome.net/thread-755625-1-1.html)
