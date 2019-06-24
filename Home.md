@@ -113,3 +113,15 @@ pubilc function dbnum(rmb) as string
                   end if 
            end  if 
 end function
+
+Sub test()
+    For i = 1 To 4
+        If Cells(i, 1) = "" Then
+           Cells(i, 2) = "空值"
+        Else
+           If IsNumeric(Cells(i, 1)) = True Then Cells(i, 2) = "数字"
+           If Cells(i, 1) Like "*[a-zA-Z]*" Then Cells(i, 2) = "英文"
+           If Cells(i, 1) Like "*[一-龥]*" Then Cells(i, 2) = "中文"
+        End If
+    Next
+End Sub
